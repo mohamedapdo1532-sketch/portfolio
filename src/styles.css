@@ -1,0 +1,52 @@
+body {
+  background-color: #121212; /* أسود غامق */
+  color: #e0e0e0;            /* رمادي فاتح للكتابة */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h5 {
+  color: #ffffff; /* عناوين بيضاء */
+}
+
+/* Cards */
+.card {
+  background-color: #1e1e1e; /* أسود أفتح شوية */
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* Fade In Animation */
+.fade-in {
+  animation: fadeIn 1s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000000 !important; /* أسود */
+}
+.navbar .nav-link {
+  color: #e0e0e0 !important;
+  transition: color 0.2s;
+}
+.navbar .nav-link:hover {
+  color: #00bcd4 !important; /* أزرق تركواز */
+}
+
+/* ألوان مميزة */
+.text-success { color: #4caf50 !important; }   /* أخضر */
+.text-info    { color: #00bcd4 !important; }   /* تركواز */
+.text-purple  { color: #9c27b0 !important; }   /* بنفسجي */
+.img-cert {
+  height: 120px;
+  width: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
